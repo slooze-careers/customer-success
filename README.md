@@ -1,11 +1,7 @@
 ![Logo](./public/brand-logo.png)
-# 🚀 Slooze - Transforming Supply Chain Technology
-**Updated as of July 2026**
-## 🏢 About Us
-We are **Slooze**, an early-stage startup on a mission to **redefine supply chain technology**.  
-Our **team of five** brings over **45 years** of combined experience in **entrepreneurship & technology**, and we are backed by **advisors with 90+ years** of expertise across various supply chain sectors.  
-
-# Practical Assessment – Customer Success & Product Marketing
+# 🚀 Slooze - Take home challenge Customer Success & Product Marketing
+**Work Location: Coimbatore**
+**Updated as of December 2026**
 
 **Product:** Zoho Inventory  
 **Website:** https://www.zoho.com/inventory/
@@ -13,11 +9,9 @@ Our **team of five** brings over **45 years** of combined experience in **entrep
 ## The Scenario
 
 Imagine you've just joined the Customer Success & Product Marketing team at Zoho Inventory.
-
 Zoho Inventory helps businesses manage inventory, orders, warehouses, purchase orders and fulfilment.
 
 The company is acquiring new customers, but there is a challenge:
-
 - Many users sign up for free trials but don't complete their initial setup.
 - Some users explore the product but continue managing their inventory using spreadsheets.
 - Business owners are unsure whether the product will fit their existing workflows.
@@ -25,15 +19,12 @@ The company is acquiring new customers, but there is a challenge:
 - Customer engagement and product adoption need improvement.
 
 You're responsible for helping prospects understand the product, helping customers get started, and ensuring they continue getting value from it.
-
 We'd like you to solve the following real-world challenges.
 
 ---
 
 ## Challenge 1: Convert a Free-Trial User into an Active Customer
-
 **Scenario**
-
 A small manufacturing and distribution business has signed up for a Zoho Inventory free trial.
 
 They currently:
@@ -47,7 +38,6 @@ The business owner created an account but hasn't completed the setup.
 It's been five days since signup.
 
 **Your task:**
-
 1. Write an email to re-engage the business owner and encourage them to explore Zoho Inventory.
 2. Design a 7-day engagement plan to help the user experience the product's value.
 3. Identify the first three features you'd encourage them to use and explain why.
@@ -58,11 +48,8 @@ It's been five days since signup.
 ## Challenge 2: Create a Product Walkthrough
 
 **Scenario**
-
 The customer has successfully imported their inventory into Zoho Inventory.
-
 However, they don't understand how to manage purchase orders and stock replenishment.
-
 They currently discover stock shortages only when a customer places an order.
 
 **Your task:**
@@ -106,7 +93,6 @@ The customer is considering discontinuing the subscription because they don't se
 **Scenario**
 
 Zoho Inventory has introduced a new feature or improved an existing capability.
-
 You need to communicate the update to existing customers.
 
 **Your task:**
@@ -121,19 +107,15 @@ Use actual product information. Do not invent features.
 
 ---
 
-## Submission Guidelines
+## 📤 Submission Guidelines
 
 **Format:** 3–5 slides or a 2–4 page document, with supporting material where necessary.
-
 **Expected effort:** 2–3 hours.
-
 **Product research:** Candidates are encouraged to explore the actual product, website, documentation and available product demonstrations.
-
 **Submission email:** interview@slooze.xyz
-
 **Subject:** SUB: Customer Success & Product Marketing – [Your Name]
 
-## Evaluation Criteria
+## 🔥 Evaluation Criteria
 
 | Criteria | Weight |
 |---|---:|
@@ -144,11 +126,8 @@ Use actual product information. Do not invent features.
 | Initiative and attention to detail | 10% |
 
 **What we're looking for:**
-
 We aren't looking for textbook answers.
-
 We want to see whether you can understand a real SaaS product, identify customer problems, explain features simply, create useful communication and take ownership of customer engagement.
-
 Treat this as if you've already joined the team.
 
 Good luck!
