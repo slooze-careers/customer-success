@@ -1,3 +1,10 @@
+![Logo](./public/brand-logo.png)
+# 🚀 Slooze - Transforming Supply Chain Technology
+**Updated as of July 2026**
+## 🏢 About Us
+We are **Slooze**, an early-stage startup on a mission to **redefine supply chain technology**.  
+Our **team of five** brings over **45 years** of combined experience in **entrepreneurship & technology**, and we are backed by **advisors with 90+ years** of expertise across various supply chain sectors.  
+
 # Practical Assessment – Customer Success & Product Marketing
 
 **Product:** Zoho Inventory  
