@@ -1,6 +1,6 @@
 ![Logo](./public/brand-logo.png)
 # 🚀 Slooze - Take home challenge Customer Success & Product Marketing
-**Work Location: Coimbatore**
+**Work Location: Coimbatore** <br>
 **Updated as of December 2026**
 
 **Product:** Zoho Inventory  
